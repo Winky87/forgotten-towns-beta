@@ -1,0 +1,36 @@
+name: Game feedback
+description: Tell us about a bug, something confusing, an idea, or something you liked.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for playing! Short and rough is fine.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback?
+      options:
+        - Something broke or looked wrong
+        - Something was confusing
+        - An idea
+        - Something I liked
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What were you doing, and what did you expect? Screenshots help a lot (drag them in or tap to attach).
+    validations:
+      required: true
+  - type: input
+    id: patch
+    attributes:
+      label: Patch number
+      description: Bottom-right of the title screen, for example "build 93 · patch 2".
+  - type: input
+    id: phone
+    attributes:
+      label: Phone
+      description: For example "Samsung Galaxy S23".
