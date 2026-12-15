@@ -21,4 +21,6 @@ Once in a while a bigger update needs a new download. When that happens, the gam
 
 ## Feedback
 
-Tell the person who sent you this link what you liked, what confused you, and anything that broke. Screenshots help a lot.
+**[Send feedback here](https://github.com/Winky87/forgotten-towns-beta/issues/new?template=feedback.yml)**: bugs, confusing bits, ideas, or things you liked. It needs a free GitHub account. If you'd rather not make one, just message the person who sent you this link.
+
+Please include the patch number from the bottom-right of the title screen, and a screenshot if you can.
